@@ -1,2 +1,2 @@
 Welcome to the Kudava wiki!
-- [API documentation]
+- [API documentation](https://github.com/gnegDev/kudava/wiki/API-documentation)
